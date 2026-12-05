@@ -1,0 +1,7 @@
+running /bin/app with our own interpreter (/lib/myld)
+libgreet: constructor ran
+hello, world (the program is called "app")
+  counter = 3
+  util_calls > 0: yes
+  the function pointer table works
+PASS: app ran under myld and exited with status 0
